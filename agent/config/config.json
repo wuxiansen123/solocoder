@@ -1,0 +1,16 @@
+{
+  "agentId": "agent-001",
+  "checkpointPath": "./checkpoints",
+  "kafka": {
+    "brokers": ["localhost:9092"],
+    "clientId": "log-agent"
+  },
+  "api": {
+    "baseUrl": "http://localhost:3000",
+    "heartbeatInterval": 30000
+  },
+  "batch": {
+    "size": 1000,
+    "timeout": 5000
+  }
+}
